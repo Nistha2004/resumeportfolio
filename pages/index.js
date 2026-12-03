@@ -108,6 +108,41 @@ export default function Home() {
             ))}
           </div>
         </div>
+       {/* Experience Section */}
+        <div className="mt-10 laptop:mt-30 p-2 laptop:p-0">
+          <h1 className="tablet:m-10 text-2xl text-bold">Experience.</h1>
+
+          <div className="mt-5 tablet:m-10 space-y-8">
+            {data.resume.experiences.map((experience) => (
+              <div key={experience.id}>
+                <h2 className="text-xl font-semibold">
+                  {experience.position}
+                </h2>
+
+                <p className="text-sm opacity-70 mt-1">
+                  {experience.dates} | {experience.type}
+                </p>
+
+                <ul className="mt-3 list-disc pl-5 space-y-2">
+                  {experience.bullets.map((bullet, index) => (
+                    <li key={index}>{bullet}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+                  
+        <div className="mt-10 laptop:mt-30 p-2 laptop:p-0">
+          <h1 className="tablet:m-10 text-2xl text-bold">Services.</h1>
+          <div className="mt-5 tablet:m-10 grid grid-cols-1 laptop:grid-cols-2 gap-6">
+            {data.services.map((service, index) => (
+              <ServiceCard
+                key={index}
+                name={service.title}
+                description={service.description}
+              />
+            ))}
 
         <div className="mt-10 laptop:mt-30 p-2 laptop:p-0">
           <h1 className="tablet:m-10 text-2xl text-bold">Services.</h1>
