@@ -86,15 +86,18 @@
     "description": "Focused on building a strong foundation in cybersecurity with hands-on projects in phishing analysis and threat detection.",
 
     "experiences": [
-      {
-        "id": "1",
-        "dates": "Nov 2025 - Feb 2026",
-        "type": "Part Time",
-        "position": "HR Recruiter - Elucidation Today",
-        "bullets": [
-          "Assisted in recruitment processes including sourcing, screening, and interview coordination."
-        ]
-      },
+       {
+    "id": "1",
+    "dates": "Sept 2026 - Present",
+    "type": "Full Time",
+    "position": "Cybersecurity Engineer - Software Technology Parks of India (STPI), MeitY,Govt of India",
+    "bullets": [
+      "Conducting Vulnerability Assessment and Penetration Testing (VAPT) of government websites and web applications.",
+      "Identifying and assessing security vulnerabilities, including security misconfigurations, authentication issues, and web application security flaws.",
+      "Using tools such as OWASP ZAP, Nmap, and Burp Suite for security testing and vulnerability analysis.",
+      "Performing security reassessments, validating remediation efforts, and preparing technical vulnerability assessment reports."
+    ]
+  },
       {
         "id": "2",
         "dates": "Aug 2025 - Sept 2025",
