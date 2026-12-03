@@ -2,7 +2,7 @@
   "name": "Nistha Sinha",
   "headerTaglineOne": "Hello 👋",
   "headerTaglineTwo": "I'm Nistha Sinha",
-  "headerTaglineThree": "Aspiring Cybersecurity Analyst",
+  "headerTaglineThree": "A Cybersecurity Engineer ",
   "headerTaglineFour": "based in India.",
   "showResume": true,
   "showBlog": false,
@@ -80,11 +80,10 @@
     }
   ],
 
- "aboutpara": "I am a BCA graduate focused on cybersecurity, with a strong interest in defensive security and Security Operations (SOC). I have hands-on experience in phishing analysis, log investigation, and identifying indicators of compromise (IOCs). I am particularly interested in how security teams detect and respond to threats in real time, and I am continuously building practical skills for SOC Analyst roles.",
+ "aboutpara": "I am a BCA graduate with a focus on cybersecurity and a strong interest in defensive security, threat detection, and Security Operations (SOC). I have professional experience in cybersecurity assessment, including web application security testing, vulnerability analysis, and security reassessment. Alongside my professional work, I have explored phishing analysis, log investigation, and identifying Indicators of Compromise (IOCs). I enjoy understanding how security teams identify threats, investigate suspicious activities, and strengthen digital security.",
   "resume": { 
-  "tagline": "👋 Aspiring Cybersecurity Analyst",
-    "description": "Focused on building a strong foundation in cybersecurity with hands-on projects in phishing analysis and threat detection.",
-
+  "tagline": "👋 A Cybersecurity Professional",
+  "description": "Cybersecurity Engineer specialized on Red Team operations, penetration testing, vulnerability assessment, and offensive security."
     "experiences": [
        {
     "id": "1",
