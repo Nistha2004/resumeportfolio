@@ -1,8 +1,9 @@
+
 {
   "name": "Nistha Sinha",
   "headerTaglineOne": "Hello 👋",
   "headerTaglineTwo": "I'm Nistha Sinha",
-  "headerTaglineThree": "A Cybersecurity Engineer ",
+  "headerTaglineThree": "A Cybersecurity Engineer",
   "headerTaglineFour": "based in India.",
   "showResume": true,
   "showBlog": false,
@@ -32,13 +33,13 @@
   ],
 
   "projects": [
-   {
-  "id": "1",
-  "title": "Log Analysis Pipeline",
-  "description": "Cybersecurity & Threat Detection",
-  "imageSrc": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=60",
-  "url": "https://github.com/Nistha2004/log-analysis-pipeline"
-},
+    {
+      "id": "1",
+      "title": "Log Analysis Pipeline",
+      "description": "Cybersecurity & Threat Detection",
+      "imageSrc": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=60",
+      "url": "https://github.com/Nistha2004/log-analysis-pipeline"
+    },
     {
       "id": "2",
       "title": "Phishing Attack Analysis",
@@ -66,12 +67,12 @@
     {
       "id": "1",
       "title": "Cybersecurity Analysis",
-      "description": "Analyzing phishing attacks, identifying Indicators of Compromise (IOCs), and understanding threat behavior."
+      "description": "Conducting security assessments, identifying vulnerabilities, and evaluating web application security."
     },
     {
       "id": "2",
-      "title": "Threat Detection",
-      "description": "Understanding attack patterns and applying detection techniques used in SOC environments."
+      "title": "Red Team & Offensive Security",
+      "description": "Assessing security controls through penetration testing, vulnerability assessment, and offensive security techniques."
     },
     {
       "id": "3",
@@ -80,23 +81,25 @@
     }
   ],
 
- "aboutpara": "I am a BCA graduate with a focus on cybersecurity and a strong interest in defensive security, threat detection, and Security Operations (SOC). I have professional experience in cybersecurity assessment, including web application security testing, vulnerability analysis, and security reassessment. Alongside my professional work, I have explored phishing analysis, log investigation, and identifying Indicators of Compromise (IOCs). I enjoy understanding how security teams identify threats, investigate suspicious activities, and strengthen digital security.",
-  "resume": { 
-  "tagline": "👋 A Cybersecurity Professional",
-  "description": "Cybersecurity Engineer specialized on Red Team operations, penetration testing, vulnerability assessment, and offensive security."
+  "aboutpara": "I am a BCA graduate and Cybersecurity Engineer focused on offensive security and Red Team operations. My experience includes web application security testing, vulnerability assessment, penetration testing, and identifying security weaknesses. I am passionate about exploring attack techniques and helping organizations strengthen their security posture.",
+
+  "resume": {
+    "tagline": "Cybersecurity Engineer | Red Team & Offensive Security",
+    "description": "Cybersecurity Engineer focused on Red Team operations, penetration testing, vulnerability assessment, and offensive security.",
+
     "experiences": [
-       {
-    "id": "1",
-    "dates": "Sept 2026 - Present",
-    "type": "Full Time",
-    "position": "Cybersecurity Engineer - Software Technology Parks of India (STPI), MeitY,Govt of India",
-    "bullets": [
-      "Conducting Vulnerability Assessment and Penetration Testing (VAPT) of government websites and web applications.",
-      "Identifying and assessing security vulnerabilities, including security misconfigurations, authentication issues, and web application security flaws.",
-      "Using tools such as OWASP ZAP, Nmap, and Burp Suite for security testing and vulnerability analysis.",
-      "Performing security reassessments, validating remediation efforts, and preparing technical vulnerability assessment reports."
-    ]
-  },
+      {
+        "id": "1",
+        "dates": "Sept 2026 - Present",
+        "type": "Full Time",
+        "position": "Cybersecurity Engineer - Software Technology Parks of India (STPI), MeitY, Government of India",
+        "bullets": [
+          "Conducting Vulnerability Assessment and Penetration Testing (VAPT) of government websites and web applications.",
+          "Identifying and assessing security vulnerabilities, including security misconfigurations, authentication issues, and web application security flaws.",
+          "Using tools such as OWASP ZAP, Nmap, and Burp Suite for security testing and vulnerability analysis.",
+          "Performing security reassessments, validating remediation efforts, and preparing technical vulnerability assessment reports."
+        ]
+      },
       {
         "id": "2",
         "dates": "Aug 2025 - Sept 2025",
@@ -114,8 +117,26 @@
       "universityPara": "Bachelor of Computer Applications (BCA), Grade: A"
     },
 
-    "languages": ["Python", "JavaScript", "HTML", "CSS"],
-    "frameworks": ["Node.js"],
-    "others": ["Cybersecurity Fundamentals", "SOC", "Incident Response", "Threat Analysis"]
+    "languages": [
+      "Python",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+
+    "frameworks": [
+      "Node.js"
+    ],
+
+    "others": [
+      "Red Team Operations",
+      "Offensive Security",
+      "Vulnerability Assessment",
+      "Penetration Testing",
+      "Web Application Security",
+      "Threat Analysis",
+      "SOC",
+      "Incident Response"
+    ]
   }
 }
