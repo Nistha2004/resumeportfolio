@@ -16,7 +16,7 @@ import Cursor from "../components/Cursor";
 import data from "../data/portfolio.json";
 
 export default function Home() {
-  // Ref
+  // Refs
   const workRef = useRef();
   const aboutRef = useRef();
   const textOne = useRef();
@@ -50,7 +50,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className={`relative ${data.showCursor && "cursor-none"}`}>
+    <div className={`relative ${data.showCursor ? "cursor-none" : ""}`}>
       {data.showCursor && <Cursor />}
 
       <Head>
@@ -102,10 +102,7 @@ export default function Home() {
         </div>
 
         {/* Work Section */}
-        <div
-          className="mt-10 laptop:mt-30 p-2 laptop:p-0"
-          ref={workRef}
-        >
+        <div className="mt-10 laptop:mt-30 p-2 laptop:p-0" ref={workRef}>
           <h1 className="text-2xl text-bold">Work.</h1>
 
           <div className="mt-5 laptop:mt-10 grid grid-cols-1 tablet:grid-cols-2 gap-4">
@@ -173,7 +170,7 @@ export default function Home() {
             </Link>
           </div>
         )}
-     
+
         {/* About Section */}
         <div
           className="mt-20 laptop:mt-40 px-4 laptop:px-10"
@@ -195,4 +192,9 @@ export default function Home() {
             </div>
           </div>
         </div>
+
+        <Footer />
+      </div>
+    </div>
+  );
 }
