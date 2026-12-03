@@ -173,23 +173,26 @@ export default function Home() {
             </Link>
           </div>
         )}
-
+     
         {/* About Section */}
         <div
-          className="mt-10 laptop:mt-40 p-2 laptop:p-0"
+          className="mt-20 laptop:mt-40 px-4 laptop:px-10"
           ref={aboutRef}
         >
-          <h1 className="tablet:m-10 text-2xl text-bold">
-            About.
-          </h1>
+          <div className="max-w-5xl mx-auto">
+            <p className="text-sm uppercase tracking-[0.3em] opacity-60 mb-3">
+              Get to know me
+            </p>
 
-          <p className="tablet:m-10 mt-2 text-xl laptop:text-3xl w-full laptop:w-3/5">
-            {data.aboutpara}
-          </p>
+            <h1 className="text-3xl tablet:text-5xl font-bold mb-8">
+              About Me<span className="opacity-50">.</span>
+            </h1>
+
+            <div className="border border-white/10 rounded-2xl p-6 tablet:p-10 bg-white/[0.03]">
+              <p className="text-base tablet:text-xl leading-relaxed opacity-80">
+                {data.aboutpara}
+              </p>
+            </div>
+          </div>
         </div>
-
-        <Footer />
-      </div>
-    </div>
-  );
 }
